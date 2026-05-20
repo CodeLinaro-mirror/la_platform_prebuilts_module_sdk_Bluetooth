@@ -50,6 +50,7 @@ android/bluetooth/BluetoothLeBroadcastChannel
 android/bluetooth/BluetoothLeBroadcastMetadata
 android/bluetooth/BluetoothLeBroadcastReceiveState
 android/bluetooth/BluetoothLeBroadcastSettings
+android/bluetooth/BluetoothLeBroadcastSinkSettings
 android/bluetooth/BluetoothLeBroadcastSinkSyncStatus
 android/bluetooth/BluetoothLeBroadcastSubgroup
 android/bluetooth/BluetoothLeBroadcastSubgroupSettings
@@ -131,6 +132,7 @@ android/bluetooth/IBluetoothStateChangeCallback
 android/bluetooth/IBluetoothVolumeControl
 android/bluetooth/IBluetoothVolumeControlCallback
 android/bluetooth/IDistanceMeasurement
+android/bluetooth/ILeConnectionCallback
 android/bluetooth/IncomingRfcommSocketInfo
 android/bluetooth/OobData
 android/bluetooth/SdpDipRecord
