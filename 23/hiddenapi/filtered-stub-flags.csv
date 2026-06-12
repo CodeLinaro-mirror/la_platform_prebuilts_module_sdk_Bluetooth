@@ -777,7 +777,7 @@ Landroid/bluetooth/BluetoothCsipSetCoordinator;->getGroupUuidMapByDevice(Landroi
 Landroid/bluetooth/BluetoothCsipSetCoordinator;->lockGroup(ILjava/util/concurrent/Executor;Landroid/bluetooth/BluetoothCsipSetCoordinator$ClientLockCallback;)Ljava/util/UUID;,system-api,test-api
 Landroid/bluetooth/BluetoothCsipSetCoordinator;->setConnectionPolicy(Landroid/bluetooth/BluetoothDevice;I)Z,system-api,test-api
 Landroid/bluetooth/BluetoothCsipSetCoordinator;->unlockGroup(Ljava/util/UUID;)Z,system-api,test-api
-Landroid/bluetooth/BluetoothDevice$$ExternalSyntheticLambda28;->get()Ljava/lang/Object;,core-platform-api,public-api,system-api,test-api
+Landroid/bluetooth/BluetoothDevice$$ExternalSyntheticLambda29;->get()Ljava/lang/Object;,core-platform-api,public-api,system-api,test-api
 Landroid/bluetooth/BluetoothDevice$1;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;,public-api,system-api,test-api
 Landroid/bluetooth/BluetoothDevice$1;->newArray(I)[Ljava/lang/Object;,public-api,system-api,test-api
 Landroid/bluetooth/BluetoothDevice$2;->apply(Ljava/lang/Object;)Ljava/lang/Object;,test-api
@@ -1177,6 +1177,12 @@ Landroid/bluetooth/BluetoothGattConnectionSettings$Builder;->setAutoConnectEnabl
 Landroid/bluetooth/BluetoothGattConnectionSettings$Builder;->setAutomaticMtuEnabled(Z)Landroid/bluetooth/BluetoothGattConnectionSettings$Builder;,public-api,system-api,test-api
 Landroid/bluetooth/BluetoothGattConnectionSettings$Builder;->setOpportunisticEnabled(Z)Landroid/bluetooth/BluetoothGattConnectionSettings$Builder;,public-api,system-api,test-api
 Landroid/bluetooth/BluetoothGattConnectionSettings$Builder;->setTransport(I)Landroid/bluetooth/BluetoothGattConnectionSettings$Builder;,public-api,system-api,test-api
+Landroid/bluetooth/BluetoothGattConnectionSettings$InnerParcel$1;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;,public-api,system-api,test-api
+Landroid/bluetooth/BluetoothGattConnectionSettings$InnerParcel$1;->newArray(I)[Ljava/lang/Object;,public-api,system-api,test-api
+Landroid/bluetooth/BluetoothGattConnectionSettings$InnerParcel;->describeContents()I,public-api,system-api,test-api
+Landroid/bluetooth/BluetoothGattConnectionSettings$InnerParcel;->equals(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
+Landroid/bluetooth/BluetoothGattConnectionSettings$InnerParcel;->hashCode()I,core-platform-api,public-api,system-api,test-api
+Landroid/bluetooth/BluetoothGattConnectionSettings$InnerParcel;->writeToParcel(Landroid/os/Parcel;I)V,public-api,system-api,test-api
 Landroid/bluetooth/BluetoothGattConnectionSettings;->getTransport()I,public-api,system-api,test-api
 Landroid/bluetooth/BluetoothGattConnectionSettings;->isAutoConnectEnabled()Z,public-api,system-api,test-api
 Landroid/bluetooth/BluetoothGattConnectionSettings;->isAutomaticMtuEnabled()Z,public-api,system-api,test-api
@@ -2746,6 +2752,14 @@ Landroid/bluetooth/IBluetoothLeBroadcastCallback$Default;->asBinder()Landroid/os
 Landroid/bluetooth/IBluetoothLeBroadcastCallback$Stub$Proxy;->asBinder()Landroid/os/IBinder;,public-api,system-api,test-api
 Landroid/bluetooth/IBluetoothLeBroadcastCallback$Stub;->asBinder()Landroid/os/IBinder;,public-api,system-api,test-api
 Landroid/bluetooth/IBluetoothLeBroadcastCallback$Stub;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z,public-api,system-api,test-api
+Landroid/bluetooth/IBluetoothLeBroadcastSink$Default;->asBinder()Landroid/os/IBinder;,public-api,system-api,test-api
+Landroid/bluetooth/IBluetoothLeBroadcastSink$Stub$Proxy;->asBinder()Landroid/os/IBinder;,public-api,system-api,test-api
+Landroid/bluetooth/IBluetoothLeBroadcastSink$Stub;->asBinder()Landroid/os/IBinder;,public-api,system-api,test-api
+Landroid/bluetooth/IBluetoothLeBroadcastSink$Stub;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z,public-api,system-api,test-api
+Landroid/bluetooth/IBluetoothLeBroadcastSinkCallback$Default;->asBinder()Landroid/os/IBinder;,public-api,system-api,test-api
+Landroid/bluetooth/IBluetoothLeBroadcastSinkCallback$Stub$Proxy;->asBinder()Landroid/os/IBinder;,public-api,system-api,test-api
+Landroid/bluetooth/IBluetoothLeBroadcastSinkCallback$Stub;->asBinder()Landroid/os/IBinder;,public-api,system-api,test-api
+Landroid/bluetooth/IBluetoothLeBroadcastSinkCallback$Stub;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z,public-api,system-api,test-api
 Landroid/bluetooth/IBluetoothManager$Default;->asBinder()Landroid/os/IBinder;,public-api,system-api,test-api
 Landroid/bluetooth/IBluetoothManager$Stub$Proxy;->asBinder()Landroid/os/IBinder;,public-api,system-api,test-api
 Landroid/bluetooth/IBluetoothManager$Stub;->asBinder()Landroid/os/IBinder;,public-api,system-api,test-api
