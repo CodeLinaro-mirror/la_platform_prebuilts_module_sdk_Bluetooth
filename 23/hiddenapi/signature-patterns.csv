@@ -112,6 +112,8 @@ android/bluetooth/IBluetoothLeAudioPeripheralCallback
 android/bluetooth/IBluetoothLeBroadcastAssistant
 android/bluetooth/IBluetoothLeBroadcastAssistantCallback
 android/bluetooth/IBluetoothLeBroadcastCallback
+android/bluetooth/IBluetoothLeBroadcastSink
+android/bluetooth/IBluetoothLeBroadcastSinkCallback
 android/bluetooth/IBluetoothManager
 android/bluetooth/IBluetoothManagerCallback
 android/bluetooth/IBluetoothMap
