@@ -1,3 +1,4 @@
+android/bluetooth/AdapterSuspendCallback
 android/bluetooth/Attributable
 android/bluetooth/AudioInputControl
 android/bluetooth/BluetoothA2dp
@@ -5,7 +6,6 @@ android/bluetooth/BluetoothA2dpSink
 android/bluetooth/BluetoothActivityEnergyInfo
 android/bluetooth/BluetoothAdapter
 android/bluetooth/BluetoothAssignedNumbers
-android/bluetooth/BluetoothAudioConfig
 android/bluetooth/BluetoothAvrcp
 android/bluetooth/BluetoothAvrcpPlayerSettings
 android/bluetooth/BluetoothClass
@@ -20,6 +20,9 @@ android/bluetooth/BluetoothGatt
 android/bluetooth/BluetoothGattCallback
 android/bluetooth/BluetoothGattCharacteristic
 android/bluetooth/BluetoothGattConnectionSettings
+android/bluetooth/BluetoothGattDatabase
+android/bluetooth/BluetoothGattDatabaseCallback
+android/bluetooth/BluetoothGattDbElement
 android/bluetooth/BluetoothGattDescriptor
 android/bluetooth/BluetoothGattIncludedService
 android/bluetooth/BluetoothGattServer
@@ -44,12 +47,16 @@ android/bluetooth/BluetoothLeAudioCodecConfig
 android/bluetooth/BluetoothLeAudioCodecConfigMetadata
 android/bluetooth/BluetoothLeAudioCodecStatus
 android/bluetooth/BluetoothLeAudioContentMetadata
+android/bluetooth/BluetoothLeAudioPeripheral
 android/bluetooth/BluetoothLeBroadcast
 android/bluetooth/BluetoothLeBroadcastAssistant
 android/bluetooth/BluetoothLeBroadcastChannel
 android/bluetooth/BluetoothLeBroadcastMetadata
 android/bluetooth/BluetoothLeBroadcastReceiveState
 android/bluetooth/BluetoothLeBroadcastSettings
+android/bluetooth/BluetoothLeBroadcastSink
+android/bluetooth/BluetoothLeBroadcastSinkSettings
+android/bluetooth/BluetoothLeBroadcastSinkSyncStatus
 android/bluetooth/BluetoothLeBroadcastSubgroup
 android/bluetooth/BluetoothLeBroadcastSubgroupSettings
 android/bluetooth/BluetoothLeCall
@@ -80,6 +87,7 @@ android/bluetooth/EncryptionStatus
 android/bluetooth/GattOffloadCapabilities
 android/bluetooth/GattOffloadSession
 android/bluetooth/IAdapter
+android/bluetooth/IAdapterSuspendCallbacks
 android/bluetooth/IAudioInputCallback
 android/bluetooth/IBluetooth
 android/bluetooth/IBluetoothA2dp
@@ -93,6 +101,7 @@ android/bluetooth/IBluetoothCsipSetCoordinatorCallback
 android/bluetooth/IBluetoothCsipSetCoordinatorLockCallback
 android/bluetooth/IBluetoothGatt
 android/bluetooth/IBluetoothGattCallback
+android/bluetooth/IBluetoothGattDatabaseCallback
 android/bluetooth/IBluetoothGattServerCallback
 android/bluetooth/IBluetoothHapClient
 android/bluetooth/IBluetoothHapClientCallback
@@ -105,9 +114,13 @@ android/bluetooth/IBluetoothHidDeviceCallback
 android/bluetooth/IBluetoothHidHost
 android/bluetooth/IBluetoothLeAudio
 android/bluetooth/IBluetoothLeAudioCallback
+android/bluetooth/IBluetoothLeAudioPeripheral
+android/bluetooth/IBluetoothLeAudioPeripheralCallback
 android/bluetooth/IBluetoothLeBroadcastAssistant
 android/bluetooth/IBluetoothLeBroadcastAssistantCallback
 android/bluetooth/IBluetoothLeBroadcastCallback
+android/bluetooth/IBluetoothLeBroadcastSink
+android/bluetooth/IBluetoothLeBroadcastSinkCallback
 android/bluetooth/IBluetoothManager
 android/bluetooth/IBluetoothManagerCallback
 android/bluetooth/IBluetoothMap
@@ -125,9 +138,11 @@ android/bluetooth/IBluetoothSap
 android/bluetooth/IBluetoothScan
 android/bluetooth/IBluetoothSocketManager
 android/bluetooth/IBluetoothStateChangeCallback
+android/bluetooth/IBluetoothTakCallback
 android/bluetooth/IBluetoothVolumeControl
 android/bluetooth/IBluetoothVolumeControlCallback
 android/bluetooth/IDistanceMeasurement
+android/bluetooth/ILeConnectionCallback
 android/bluetooth/IncomingRfcommSocketInfo
 android/bluetooth/OobData
 android/bluetooth/SdpDipRecord
@@ -139,7 +154,7 @@ android/bluetooth/SdpRecord
 android/bluetooth/SdpSapsRecord
 android/bluetooth/SocketMetrics
 android/bluetooth/State
-android/bluetooth/SystemServiceMessenger
+android/bluetooth/TakStatus
 android/bluetooth/UidTraffic
 android/bluetooth/le/**
 com/android/bluetooth/**
